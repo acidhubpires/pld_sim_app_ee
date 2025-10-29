@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+*.pyo
+*.pyd
+*.log
+
+# Streamlit cache
+.streamlit/
+.cache/
+*.xlsx
+*.csv
